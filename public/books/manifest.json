@@ -1,0 +1,138 @@
+[
+  {
+    "id": "automate-the-boring-stuff-with-python",
+    "title": "Automate the Boring Stuff with Python",
+    "author": "",
+    "format": "PDF",
+    "category": "01 - CS/03 - Programming",
+    "file": "/books/01%20-%20CS/03%20-%20Programming/Automate%20the%20Boring%20Stuff%20with%20Python.pdf"
+  },
+  {
+    "id": "black-hat-python-python-programming-for-hackers-and-pentesters",
+    "title": "Black Hat Python Python Programming for Hackers and Pentesters",
+    "author": "",
+    "format": "PDF",
+    "category": "01 - CS/03 - Programming",
+    "file": "/books/01%20-%20CS/03%20-%20Programming/Black%20Hat%20Python%20Python%20Programming%20for%20Hackers%20and%20Pentesters.pdf"
+  },
+  {
+    "id": "c-programming-a-modern-approach-kn-king",
+    "title": "C Programming A Modern Approach - KN King",
+    "author": "",
+    "format": "PDF",
+    "category": "01 - CS/03 - Programming",
+    "file": "/books/01%20-%20CS/03%20-%20Programming/C%20Programming%20A%20Modern%20Approach%20-%20KN%20King.pdf"
+  },
+  {
+    "id": "cc-certified-in-cybersecurity-study-guide-chapple-mike",
+    "title": "CC Certified in Cybersecurity Study Guide - Chapple Mike",
+    "author": "",
+    "format": "PDF",
+    "category": "01 - CS/00 - CC",
+    "file": "/books/01%20-%20CS/00%20-%20CC/CC%20Certified%20in%20Cybersecurity%20Study%20Guide%20-%20Chapple%20Mike.pdf"
+  },
+  {
+    "id": "ccna-200-301-official-cert-guide-volume-1",
+    "title": "CCNA 200-301 Official Cert Guide Volume 1",
+    "author": "",
+    "format": "PDF",
+    "category": "01 - CS/01 - CCNA",
+    "file": "/books/01%20-%20CS/01%20-%20CCNA/CCNA%20200-301%20Official%20Cert%20Guide%20Volume%201.pdf"
+  },
+  {
+    "id": "ccna-200-301-official-cert-guide-volume-2",
+    "title": "CCNA 200-301 Official Cert Guide Volume 2",
+    "author": "",
+    "format": "PDF",
+    "category": "01 - CS/01 - CCNA",
+    "file": "/books/01%20-%20CS/01%20-%20CCNA/CCNA%20200-301%20Official%20Cert%20Guide%20Volume%202.pdf"
+  },
+  {
+    "id": "comptia-linux-study-guide-exam-xk0-004-bresnahan-christine-blum-richard",
+    "title": "CompTIA Linux+ Study Guide (Exam XK0‐004) - Bresnahan, Christine Blum, Richard",
+    "author": "",
+    "format": "PDF",
+    "category": "01 - CS/02 - Linux",
+    "file": "/books/01%20-%20CS/02%20-%20Linux/CompTIA%20Linux%2B%20Study%20Guide%20(Exam%20XK0%E2%80%90004)%20-%20Bresnahan%2C%20Christine%20Blum%2C%20Richard.pdf"
+  },
+  {
+    "id": "comptia-linux-study-guide-exam-xk0-004-bresnahan-christine-blum-richard-z-library-sk-1lib-sk-z-lib-sk",
+    "title": "CompTIA Linux+ Study Guide (Exam XK0‐004) (Bresnahan, Christine Blum, Richard) (z-library.sk, 1lib.sk, z-lib.sk)",
+    "author": "",
+    "format": "PDF",
+    "category": "01 - CS/02 - Linux",
+    "file": "/books/01%20-%20CS/02%20-%20Linux/CompTIA%20Linux%2B%20Study%20Guide%20(Exam%20XK0%E2%80%90004)%20%20(Bresnahan%2C%20Christine%20Blum%2C%20Richard)%20(z-library.sk%2C%201lib.sk%2C%20z-lib.sk).pdf"
+  },
+  {
+    "id": "exams-cc-exam-outline-english-revised-01-2026-final",
+    "title": "EXAMS-CC_Exam_Outline-English-Revised-01-2026-Final",
+    "author": "",
+    "format": "PDF",
+    "category": "01 - CS/00 - CC",
+    "file": "/books/01%20-%20CS/00%20-%20CC/EXAMS-CC_Exam_Outline-English-Revised-01-2026-Final.pdf"
+  },
+  {
+    "id": "hacking-the-art-of-exploitation",
+    "title": "Hacking The Art of Exploitation",
+    "author": "",
+    "format": "PDF",
+    "category": "01 - CS/04 - Cyber Security",
+    "file": "/books/01%20-%20CS/04%20-%20Cyber%20Security/Hacking%20The%20Art%20of%20Exploitation.pdf"
+  },
+  {
+    "id": "how-linux-works-3rd-edition-what-every-superuser-should-know-brian-ward",
+    "title": "How Linux Works, 3rd Edition What Every Superuser Should Know - Brian Ward",
+    "author": "",
+    "format": "PDF",
+    "category": "01 - CS/02 - Linux",
+    "file": "/books/01%20-%20CS/02%20-%20Linux/How%20Linux%20Works%2C%203rd%20Edition%20What%20Every%20Superuser%20Should%20Know%20-%20Brian%20Ward.pdf"
+  },
+  {
+    "id": "mike-chapple-david-seidl-comptia-security-study-guide-with-over-500-practice-test-questions-exam-sy0-701-sybex-2023",
+    "title": "Mike Chapple_ David Seidl - CompTIA Security+ Study Guide with over 500 Practice Test Questions _ Exam SY0-701-Sybex (2023)",
+    "author": "",
+    "format": "EPUB",
+    "category": "01 - CS/04 - Cyber Security",
+    "file": "/books/01%20-%20CS/04%20-%20Cyber%20Security/Mike%20Chapple_%20David%20Seidl%20-%20CompTIA%20Security%2B%20Study%20Guide%20with%20over%20500%20Practice%20Test%20Questions%20_%20Exam%20SY0-701-Sybex%20(2023).epub"
+  },
+  {
+    "id": "sfml-game-development",
+    "title": "SFML Game Development",
+    "author": "",
+    "format": "PDF",
+    "category": "01 - CS/03 - Programming/SFML",
+    "file": "/books/01%20-%20CS/03%20-%20Programming/SFML/SFML%20Game%20Development.pdf"
+  },
+  {
+    "id": "sfml-game-development-by-example",
+    "title": "SFML Game Development by Example",
+    "author": "",
+    "format": "PDF",
+    "category": "01 - CS/03 - Programming/SFML",
+    "file": "/books/01%20-%20CS/03%20-%20Programming/SFML/SFML%20Game%20Development%20by%20Example.pdf"
+  },
+  {
+    "id": "social-engineering-the-science-of-human-hacking-wiley-2018",
+    "title": "Social Engineering - The Science of Human Hacking-Wiley (2018)",
+    "author": "",
+    "format": "PDF",
+    "category": "01 - CS/04 - Cyber Security",
+    "file": "/books/01%20-%20CS/04%20-%20Cyber%20Security/Social%20Engineering%20-%20The%20Science%20of%20Human%20Hacking-Wiley%20(2018).pdf"
+  },
+  {
+    "id": "the-linux-command-line-a-complete-introduction-3rd-edition",
+    "title": "The Linux Command Line A Complete Introduction, 3rd Edition",
+    "author": "",
+    "format": "PDF",
+    "category": "01 - CS/02 - Linux",
+    "file": "/books/01%20-%20CS/02%20-%20Linux/The%20Linux%20Command%20Line%20A%20Complete%20Introduction%2C%203rd%20Edition.pdf"
+  },
+  {
+    "id": "the-web-application-hackers-handbook-finding-and-exploiting-security-flaws",
+    "title": "The Web Application Hackers Handbook Finding and Exploiting Security Flaws",
+    "author": "",
+    "format": "PDF",
+    "category": "01 - CS/04 - Cyber Security",
+    "file": "/books/01%20-%20CS/04%20-%20Cyber%20Security/The%20Web%20Application%20Hackers%20Handbook%20Finding%20and%20Exploiting%20Security%20Flaws.pdf"
+  }
+]

@@ -1,0 +1,4 @@
+import WorkspaceShell from '@/components/workspace-shell'
+import Link from 'next/link'
+import { Sparkles } from 'lucide-react'
+export default function HighlightsPage(){return <WorkspaceShell active="/highlights"><main className="px-5 py-8 sm:px-8 lg:px-12 lg:py-12"><p className="text-xs font-semibold uppercase tracking-[.2em] text-muted-foreground">Your saved thinking</p><h1 className="mt-3 font-serif text-6xl tracking-[-.06em]">Highlights</h1><div className="mt-10 rounded-2xl border border-dashed border-border bg-card p-12 text-center"><Sparkles className="mx-auto size-6 text-muted-foreground"/><p className="mt-4 font-medium">No highlights yet</p><p className="mt-2 text-sm text-muted-foreground">Save a passage while reading and it will appear here across every device.</p><Link href="/library" className="mt-6 inline-flex rounded-lg bg-primary px-4 py-2.5 text-sm font-medium text-primary-foreground">Browse your library</Link></div></main></WorkspaceShell>}
